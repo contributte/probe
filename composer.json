@@ -1,0 +1,57 @@
+{
+	"name": "contributte/probe",
+	"description": "AI-friendly inspection commands for Nette applications",
+	"keywords": [
+		"nette",
+		"probe",
+		"console",
+		"debug",
+		"inspection"
+	],
+	"type": "library",
+	"license": "MIT",
+	"homepage": "https://github.com/contributte/probe",
+	"authors": [
+		{
+			"name": "Milan Felix Šulc",
+			"homepage": "https://f3l1x.io"
+		}
+	],
+	"require": {
+		"php": ">=8.2",
+		"contributte/console": "^0.12.0",
+		"nette/application": "^3.2.5",
+		"nette/di": "^3.1.8",
+		"nette/robot-loader": "^4.1.0",
+		"tracy/tracy": "^2.10.3"
+	},
+	"require-dev": {
+		"contributte/phpstan": "^0.3.0",
+		"contributte/qa": "^0.4.0",
+		"contributte/tester": "^0.4.0"
+	},
+	"autoload": {
+		"psr-4": {
+			"Contributte\\Probe\\": "src"
+		}
+	},
+	"autoload-dev": {
+		"psr-4": {
+			"Tests\\": "tests"
+		}
+	},
+	"minimum-stability": "dev",
+	"prefer-stable": true,
+	"config": {
+		"sort-packages": true,
+		"allow-plugins": {
+			"phpstan/extension-installer": true,
+			"dealerdirect/phpcodesniffer-composer-installer": true
+		}
+	},
+	"extra": {
+		"branch-alias": {
+			"dev-master": "0.1.x-dev"
+		}
+	}
+}
